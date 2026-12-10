@@ -13,4 +13,4 @@ Kulaklıkla oyna.
 
 ---
 
-*Third-person-free psychological horror. Turkish and English. Demo for Windows on the Releases page.*
+*First-person psychological horror game (18+). Turkish and English. Windows demo on the Releases page.*
